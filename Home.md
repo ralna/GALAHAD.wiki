@@ -62,8 +62,8 @@ directory:</p>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     <a href="http://www.hsl.rl.ac.uk/download/hslarchive-galahad/latest">http://www.hsl.rl.ac.uk/download/hslarchive-galahad/latest</a>
 
-<p align="justify">
-complete the download form, and obtain a gzip/tar.gz bundle by email.</p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+complete the download form, and obtain a zip/tar.gz bundle by email.</p>
 
 <ul>
 	<li>To download SIFDecode using svn,</li>
@@ -114,8 +114,8 @@ complete the download form, and obtain a gzip/tar.gz bundle by email.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     <a href="http://www.hsl.rl.ac.uk/download/hsl-galahad/latest/d">http://www.hsl.rl.ac.uk/download/hsl-galahad/latest/d</a>
 
-<p align="justify">
-complete the download form, wait to be authorized and obtain a gzip/tar.gz bundle by email.</p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+complete the download form, wait to be authorized and obtain a zip/tar.gz bundle by email.</p>
 
 
 <p align="justify">
