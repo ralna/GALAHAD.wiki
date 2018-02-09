@@ -2,7 +2,7 @@
 <h2>GALAHAD, a library of packages for nonlinear optimization</h2>
 
 <p align="justify">
-<strong>GALAHAD </strong>is an evolving library of Fortran 2003 packages for nonlinear optimization. It contains packages for general constrained and unconstrained optimization, quadratic programming, nonlinear least-squares fitting as well as those for solving a large variety of basic optimization subproblems. From 2017, the majority of the library is available as open-source software.</p>
+<strong>GALAHAD </strong>is an evolving library of modern Fortran packages for nonlinear optimization. It contains packages for general constrained and unconstrained optimization, quadratic programming, nonlinear least-squares fitting as well as those for solving a large variety of basic optimization subproblems. From 2017, the majority of the library is available as open-source software.</p>
 
 <p align="justify">
 Linux and OSX users wishing to install with gcc/gfortran may install GALAHAD using the <a href="https://github.com/dpo/homebrew-cutest">Homebrew</a> package manager.</p>
@@ -16,7 +16,7 @@ least-squares fitting and/or regularization routines, you will also need
 the package CUTEst; CUTEst is not necessary if you simply wish to use
 LANCELOT B to solve problems written as .SIF files. If you are an academic
 with a recognised academic email address, you may enhance the behaviour
-of GALAHAD by obtaining relevant packages from HSL itself.</p>
+of GALAHAD by obtaining additional relevant packages from HSL itself.</p>
 
 <p align="justify">
 To keep things simple, install all of the required packages in the same
