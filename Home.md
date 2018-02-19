@@ -63,7 +63,7 @@ directory:</p>
     <a href="http://www.hsl.rl.ac.uk/download/hslarchive-galahad/latest">http://www.hsl.rl.ac.uk/download/hslarchive-galahad/latest</a>
 
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-complete the download form, and obtain a zip/tar.gz bundle by email.</p>
+complete the download form, and obtain a zip/tar.gz bundle by return email.</p>
 
 <ul>
 	<li>To download SIFDecode using svn,</li>
