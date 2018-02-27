@@ -13,7 +13,7 @@ To use GALAHAD, you will need to install three packages, ARCHDefs,
 GALAHAD and the HSL Archive. If you plan to use GALAHAD to solve problems
 written as .SIF files, you will also need the package SIFDecode. If, in
 addition, you plan to use the CUTEst interfaces to the GALAHAD&#39;s QP,
-least-squares fitting and/or regularization routines, you will also need
+least-squares fitting and/or regularization routines, you will need
 the package CUTEst; CUTEst is not necessary if you simply wish to use
 LANCELOT B to solve problems written as .SIF files. If you are an academic
 with a recognised academic email address, you may enhance the behaviour
