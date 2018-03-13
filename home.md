@@ -48,12 +48,12 @@ directory:</p>
 </ul>
 
 <p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; svn checkout --username anonymous <a href="http://github.com/ralna/GALAHADs">https://github.com/ralna/GALAHAD/trunk</a> ./archdefs</p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; svn checkout --username anonymous <a href="http://github.com/ralna/GALAHADs">https://github.com/ralna/GALAHAD/trunk</a> ./galahad</p>
 
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (with a blank password if prompted), or, using git, </p>
 
 <p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; git clone <a href="http://github.com/ralna/GALAHAD">https://github.com/ralna/GALAHAD</a> ./archdefs</p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; git clone <a href="http://github.com/ralna/GALAHAD">https://github.com/ralna/GALAHAD</a> ./galahad</p>
 
 <ul>
 	<li>To obtain the required HSL Archive files, go to</li>
