@@ -48,7 +48,7 @@ directory:</p>
 </ul>
 
 <p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; svn checkout --username anonymous <a href="http://github.com/ralna/GALAHADs">https://github.com/ralna/GALAHAD/trunk</a> ./galahad</p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; svn checkout --username anonymous <a href="http://github.com/ralna/GALAHAD">https://github.com/ralna/GALAHAD/trunk</a> ./galahad</p>
 
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (with a blank password if prompted), or, using git, </p>
 
