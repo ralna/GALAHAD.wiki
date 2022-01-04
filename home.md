@@ -28,7 +28,7 @@ directory:</p>
 </ul>
 
 <p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; svn checkout --username anonymous <a href="http://github.com/ralna/ARCHDdefs">https://github.com/ralna/ARCHDefs/trunk</a> ./archdefs</p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; svn checkout --username anonymous <a href="http://github.com/ralna/ARCHDefs">https://github.com/ralna/ARCHDefs/trunk</a> ./archdefs</p>
 
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (with a blank password if prompted), or, using git, </p>
 
