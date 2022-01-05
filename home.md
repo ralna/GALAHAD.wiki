@@ -33,7 +33,7 @@ directory:</p>
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (with a blank password if prompted), or, using git, </p>
 
 <p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; git clone <a href="http://github.com/ralna/ARCHDdefs">https://github.com/ralna/ARCHDefs</a> ./archdefs</p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; git clone <a href="http://github.com/ralna/ARCHDefs">https://github.com/ralna/ARCHDefs</a> ./archdefs</p>
 
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; or go to the web page&nbsp;</p>
 
