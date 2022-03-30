@@ -2,11 +2,13 @@
 <h2>GALAHAD, a library of packages for nonlinear optimization</h2>
 
 <p align="justify">
-<strong>GALAHAD </strong>is an evolving library of modern Fortran packages, with C and Matlab interfaces, for nonlinear optimization. It contains packages for general constrained and unconstrained optimization, quadratic programming, nonlinear least-squares fitting as well as those for solving a large variety of basic optimization subproblems. Since 2017, the library has been available as open-source software under 
+<strong>GALAHAD </strong>is an evolving library of modern Fortran packages, with C and Matlab interfaces, for nonlinear optimization. It contains packages for general constrained and unconstrained optimization, linear and quadratic programming, nonlinear least-squares fitting and approximate global optimization, as well as those for solving a large variety of basic optimization subproblems. Since 2017, the library has been available as open-source software under 
 <a href="https://www.gnu.org/licenses/lgpl-3.0">LGPL 3.0</a>.</p>
 
+<!--
 <p align="justify">
 Linux and OSX users wishing to install with gcc/gfortran may install GALAHAD using the <a href="https://github.com/dpo/homebrew-cutest">Homebrew</a> package manager.</p>
+-->
 
 <p align="justify">
 To use GALAHAD, you will need to install three packages, ARCHDefs,
