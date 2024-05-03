@@ -123,3 +123,6 @@ complete the download form, wait to be authorized and obtain a zip/tar.gz bundle
 
 <p align="justify">
 Now follow the instructions in the <a href="https://raw.githubusercontent.com/ralna/GALAHAD/master/doc/README">./galahad/README</a> file.</p>
+
+<p align="justify">
+Documentation is available <a href="https://ralna.github.io/galahad_docs/">here</a>.
